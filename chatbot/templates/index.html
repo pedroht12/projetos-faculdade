@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ChatEdu - Auxílio aos Estudantes</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="cabecalho">
+            <div class="logo">🎓</div>
+
+            <div>
+                <h1>ChatEdu</h1>
+                <p>Assistente virtual para estudantes</p>
+            </div>
+        </header>
+
+
+        <main class="chat">
+
+            <div id="mensagens" class="mensagens">
+
+                <div class="mensagem bot">
+                    <div class="avatar">🤖</div>
+
+                    <div class="texto">
+                        Olá! 👋<br>
+                        Sou o ChatEdu. Posso ajudar com dúvidas sobre
+                        matérias, provas, atividades, horários e programação.
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="sugestoes">
+
+                <button onclick="perguntar('O que é Python?')">
+                    O que é Python?
+                </button>
+
+                <button onclick="perguntar('O que é Flask?')">
+                    O que é Flask?
+                </button>
+
+                <button onclick="perguntar('Quando será a prova?')">
+                    Prova
+                </button>
+
+                <button onclick="perguntar('Tenho uma atividade')">
+                    Atividade
+                </button>
+
+            </div>
+
+
+            <div class="entrada">
+
+                <input
+                    type="text"
+                    id="campoMensagem"
+                    placeholder="Digite sua pergunta..."
+                    autocomplete="off"
+                >
+
+                <button id="botaoEnviar" onclick="enviarMensagem()">
+                    Enviar
+                </button>
+
+            </div>
+
+        </main>
+
+
+        <footer>
+            <p>Projeto acadêmico - ChatEdu</p>
+        </footer>
+
+    </div>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
